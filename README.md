@@ -1,0 +1,2 @@
+# PersonalManagementSMPKCourse
+Created for diploma
